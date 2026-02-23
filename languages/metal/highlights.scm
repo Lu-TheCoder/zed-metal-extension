@@ -1,35 +1,31 @@
 ;; highlights.scm for Metal
 
-(
-  ;; Keywords
-  (keyword) @keyword
-  ("float" @keyword)
-  ("int" @keyword)
-  ("bool" @keyword)
-  ("void" @keyword)
-  ("half" @keyword)
-  ("double" @keyword)
-  ("char" @keyword)
-  ("short" @keyword)
-  ("long" @keyword)
-  ("unsigned" @keyword)
+;; Types
+(type) @type.builtin
+(type_qualifier) @type.qualifier
+(function_qualifier) @keyword.modifier
 
-  ;; Types
-  (type) @type
-  ("Metal::float4" @type)
-  ("Metal::float3" @type)
+;; Keywords
+"return" @keyword.control.return
+"using" @keyword
+"namespace" @keyword
 
-  ;; Functions
-  (function_declaration
-    name: (identifier) @function)
+;; Functions
+(function_declaration (identifier) @function.name)
+(call_expression (identifier) @function.call)
 
-  ;; Variables
-  (variable_declaration
-    name: (identifier) @variable)
+;; Variables
+(variable_declaration (identifier) @variable)
+(parameter (identifier) @variable.parameter)
 
-  ;; Comments
-  (comment) @comment
+;; Comments
+(comment) @comment
 
-  ;; Preprocessor
-  (preprocessor_directive) @preproc
-)
+;; Preprocessor
+(preprocessor_directive) @keyword.directive
+
+;; Literals
+(number_literal) @number
+
+;; Identifiers
+(identifier) @variable

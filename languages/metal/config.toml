@@ -1,9 +1,8 @@
-name = "metal"
+name = "Metal"
 grammar = "metal"
-path_suffixes = ["metal",]
+path_suffixes = ["metal"]
 line_comments = ["//"]
 block_comments = ["/*", "*/"]
-file_extensions = ["metal"]
 autoclose_before = ",]}"
 brackets = [
     { start = "{", end = "}", close = true, newline = true },
