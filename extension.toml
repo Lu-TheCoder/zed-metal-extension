@@ -1,0 +1,11 @@
+id = "metal"
+name = "Metal"
+version = "0.0.1"
+schema_version = 1
+authors = ["LuTheCoder <luthecoder@gmail.com>"]
+description = "Zed Extension for Metal shading language"
+repository = "https://github.com/Lu-TheCoder/zed-metal-extension"
+
+[grammars.metal]
+repository = "https://github.com/Lu-TheCoder/tree-sitter-metal"
+commit = "c878e8cf9aec133eff23f67ab40ed09dc7bdd86c"

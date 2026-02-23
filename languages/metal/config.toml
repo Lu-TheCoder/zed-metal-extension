@@ -1,0 +1,13 @@
+name = "metal"
+grammar = "metal"
+path_suffixes = ["metal",]
+line_comments = ["//"]
+block_comments = ["/*", "*/"]
+file_extensions = ["metal"]
+autoclose_before = ",]}"
+brackets = [
+    { start = "{", end = "}", close = true, newline = true },
+    { start = "[", end = "]", close = true, newline = true },
+    { start = "\"", end = "\"", close = true, newline = false, not_in = ["comment", "string"] },
+    { start = "'", end = "'", close = true, newline = false, not_in = ["comment", "string"] },
+]
